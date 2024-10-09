@@ -1,8 +1,9 @@
-あるいは (aruiwa): or, possibly
-ばかり (bakari): about, approximately
-ばかりだ (bakari da): continue to
-ばかりに (bakari ni): because, on account of
-ぶりに (buri ni): for the first time in
+* あるいは (aruiwa): or, possibly
+* ばかり (bakari): about, approximately
+* ばかりだ (bakari da): continue to
+* ばかりに (bakari ni): because, on account of
+* ぶりに (buri ni): for the first time in
+
 ちっとも～ない (chitto mo~nai): not at all, not in the least
 だけあって (dake atte): …being the case, precisely because
 だけでなく (dake de naku): not only… but also
