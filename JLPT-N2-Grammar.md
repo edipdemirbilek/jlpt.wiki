@@ -3,22 +3,22 @@
 * ばかりだ (bakari da): continue to
 * ばかりに (bakari ni): because, on account of
 * ぶりに (buri ni): for the first time in
+* ちっとも～ない (chitto mo~nai): not at all, not in the least
+* だけあって (dake atte): …being the case, precisely because
+* だけでなく (dake de naku): not only… but also
+* だけましだ (dake mashi da): one should feel grateful for
+* だけに (dake ni): …being the case, precisely because
+* だけのことはある (dake no koto wa aru): no wonder, it’s not surprising that
+* だけは (dake wa): to do all that one can
+* だって (datte): because, but
+* (で)すら (de sura): even
+* ではないか (dewa nai ka): let’s do something, why don’t we
+* でしかない (de shika nai): merely, nothing but, no more than
+* どころではない (dokoro dewa nai): this is not the time for…
+* どうせ (douse): anyway, anyhow
+* どうやら (dou yara): it seems like, it appears that
+* える / うる (eru/uru): can, is possible
 
-ちっとも～ない (chitto mo~nai): not at all, not in the least
-だけあって (dake atte): …being the case, precisely because
-だけでなく (dake de naku): not only… but also
-だけましだ (dake mashi da): one should feel grateful for
-だけに (dake ni): …being the case, precisely because
-だけのことはある (dake no koto wa aru): no wonder, it’s not surprising that
-だけは (dake wa): to do all that one can
-だって (datte): because, but
-(で)すら (de sura): even
-ではないか (dewa nai ka): let’s do something, why don’t we
-でしかない (de shika nai): merely, nothing but, no more than
-どころではない (dokoro dewa nai): this is not the time for…
-どうせ (douse): anyway, anyhow
-どうやら (dou yara): it seems like, it appears that
-える / うる (eru/uru): can, is possible
 えない (enai): unable to, cannot
 ふたたび (futatabi): again, once more
 ふうに (fuu ni): in a way (this way/that way/what way)
