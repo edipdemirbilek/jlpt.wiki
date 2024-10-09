@@ -1,328 +1,302 @@
-### 1. **あるいは: or, possibly**
+# あるいは
 
-Meaning:
+**Meaning:** あるいは (aruiwa) means "or" or "possibly." It is used to present alternative options or possibilities. 
 
-"あるいは" is used to indicate two or more alternatives or possibilities, equivalent to "or" or "possibly." It's slightly more formal than other ways to say "or."
+### Comparison:
+- **Similar Grammar:** あるいは is similar to **または (mata wa)**, which also means "or." However, あるいは is often used in more formal contexts and can indicate uncertainty or a broader range of possibilities, while または is more straightforward.
 
-Comparison:
+### Example Sentences:
+1. 明日、雨が降るか、あるいは晴れるかもしれません。  
+   (あした、あめがふるか、あるいははれるかもしれません。)  
+   "Tomorrow, it might rain or it might be sunny."
 
-- **または:** Both mean "or," but "あるいは" is more formal and can suggest uncertainty or possibility.
-- **もしくは:** Also means "or," but is used more in spoken language and informal contexts.
+2. 彼は日本人か、あるいは韓国人かもしれない。  
+   (かれはにほんじんか、あるいはかんこくじんかもしれない。)  
+   "He could be Japanese or possibly Korean."
 
-Examples:
+3. あの映画は、面白いか、あるいは退屈だ。  
+   (あのえいがは、おもしろいか、あるいはたいくつだ。)  
+   "That movie is either interesting or boring."
 
-1. 電車で行くか、**あるいは**バスを使うか考え中です。  
-   (でんしゃで いくか、**あるいは** ばすを つかうか かんがえちゅうです。)  
-   (I'm thinking about whether to take the train or possibly use the bus.)
-
-2. コーヒー**あるいは**紅茶をお選びください。  
-   (こーひー **あるいは** こうちゃを おえらびください。)  
-   (Please choose either coffee or tea.)
-
-3. 彼は忙しいから、**あるいは**来ないかもしれない。  
-   (かれは いそがしいから、**あるいは** こないかもしれない。)  
-   (He’s busy, so he might possibly not come.)
+### Unusual Fact:
+Something unusual about あるいは is its ability to suggest a sense of uncertainty. Unlike the more definitive choices presented by または, あるいは can imply that both options are possible but not guaranteed, making it a nuanced choice in conversation.
 
 ---
 
-### 2. **ばかり: about, approximately**
+# ばかり
 
-Meaning:
+**Meaning:** ばかり (bakari) can mean "about" or "approximately" when used with a noun to indicate a rough estimate of quantity or time.
 
-"ばかり" means "about" or "approximately" when used with numbers or quantities. It gives a rough estimation.
+### Comparison:
+- **Similar Grammar:** ばかり can be compared to **ごろ (goro)**, which also indicates an approximation. However, ごろ is primarily used with time, while ばかり can refer to both quantity and time.
 
-Comparison:
+### Example Sentences:
+1. 彼は一時間ばかり待った。  
+   (かれはいちじかんばかりまった。)  
+   "He waited for about an hour."
 
-- **ぐらい／くらい:** Both mean "about," but "ばかり" can sometimes have a softer or more vague feel.
-- **ほど:** "ほど" emphasizes a degree or extent and is used more in comparisons.
+2. それは二万円ばかりの価値がある。  
+   (それはにまんえんばかりのかちがある。)  
+   "That is worth approximately 20,000 yen."
 
-Examples:
+3. 昨日は三十人ばかり来ました。  
+   (きのうはさんじゅうにんばかりきました。)  
+   "About thirty people came yesterday."
 
-1. 彼は毎日2時間**ばかり**運動している。  
-   (かれは まいにち にじかん**ばかり** うんどうしている。)  
-   (He exercises for about two hours every day.)
-
-2. この公園には50人**ばかり**の人がいる。  
-   (この こうえんには ごじゅうにん**ばかり**の ひとが いる。)  
-   (There are about 50 people in this park.)
-
-3. 最近は食べ物の値段が高くて、千円**ばかり**じゃ足りない。  
-   (さいきんは たべものの ねだんが たかくて、せんえん**ばかり**じゃ たりない。)  
-   (Recently, food prices have gone up, and about 1000 yen is not enough.)
+### Unusual Fact:
+The unusual aspect of ばかり is that it can also imply a sense of excess or overabundance when used with certain contexts, giving it a nuanced flavor beyond simple approximation.
 
 ---
 
-### 3. **ばかりだ: continue to**
+# ばかりだ
 
-Meaning:
+**Meaning:** ばかりだ (bakari da) means "continue to" or "only." It is used to express a situation that is either continuously occurring or limited to a specific action or state.
 
-"ばかりだ" is used to express something continuing to happen in a certain direction, often implying a negative situation that is worsening.
+### Comparison:
+- **Similar Grammar:** It is similar to **一方だ (ippou da)**, which means "is continuing" or "is getting more." However, 一方だ usually indicates a negative trend, while ばかりだ can be neutral or even positive depending on the context.
 
-Comparison:
+### Example Sentences:
+1. 彼は仕事ばかりしている。  
+   (かれはしごとばかりしている。)  
+   "He is only working."
 
-- **一方だ (いっぽうだ):** Similar in meaning, expressing that something is continuing in one direction, often negative.
-- **だけだ:** More neutral, stating that only one thing remains or is happening.
+2. 最近、勉強ばかりで遊んでいない。  
+   (さいきん、べんきょうばかりであそんでいない。)  
+   "Lately, I've only been studying and not playing."
 
-Examples:
+3. このプロジェクトは、時間がかかるばかりだ。  
+   (このプロジェクトは、じかんがかかるばかりだ。)  
+   "This project just continues to take time."
 
-1. 最近、物価は上がる**ばかりだ**。  
-   (さいきん、ぶっかは あがる**ばかりだ**。)  
-   (Recently, prices keep going up.)
-
-2. 彼の健康は悪くなる**ばかりだ**。  
-   (かれの けんこうは わるくなる**ばかりだ**。)  
-   (His health is only getting worse.)
-
-3. 問題は増える**ばかりだ**。  
-   (もんだいは ふえる**ばかりだ**。)  
-   (The problems are just increasing.)
+### Unusual Fact:
+An interesting point about ばかりだ is its ability to convey a sense of monotony or lack of variety, making it particularly useful in expressing frustration or discontent with a repetitive situation.
 
 ---
 
-### 4. **ばかりに: because, on account of**
+# ばかりに
 
-Meaning:
+**Meaning:** ばかりに (bakari ni) means "because of" or "on account of." It is used to indicate that a particular action or situation resulted in an unintended consequence.
 
-"ばかりに" is used to express that something happened **because** of a specific reason, often leading to an unexpected or undesirable result.
+### Comparison:
+- **Similar Grammar:** It can be compared to **ために (tame ni)**, which also means "because of" or "for the sake of." However, ために emphasizes intention and purpose, while ばかりに suggests that the consequence was unexpected or unfortunate.
 
-Comparison:
+### Example Sentences:
+1. 彼女は遅刻したばかりに、会議に参加できなかった。  
+   (かのじょはちこくしたばかりに、かいぎにさんかできなかった。)  
+   "She couldn't attend the meeting because she was late."
 
-- **からこそ:** Both emphasize a cause, but "ばかりに" often suggests that the result is unfortunate or unexpected, while "からこそ" emphasizes a positive or justified outcome.
-- **ために:** Used to express a reason or cause, but "ばかりに" focuses on regret or negative consequences.
+2. お金がないばかりに、旅行に行けない。  
+   (おかねがないばかりに、りょこうにいけない。)  
+   "I can't go on a trip because I don't have money."
 
-Examples:
+3. 彼のアドバイスを無視したばかりに、失敗した。  
+   (かれのあどばいすをむししたばかりに、しっぱいした。)  
+   "I failed because I ignored his advice."
 
-1. 彼がミスをした**ばかりに**、計画が台無しになった。  
-   (かれが みすを した**ばかりに**、けいかくが だいなしに なった。)  
-   (Because he made a mistake, the plan was ruined.)
-
-2. お金がなかった**ばかりに**、旅行に行けなかった。  
-   (おかねが なかった**ばかりに**、りょこうに いけなかった。)  
-   (Because I didn’t have money, I couldn’t go on the trip.)
-
-3. 一言余計なことを言った**ばかりに**、彼女を怒らせてしまった。  
-   (ひとこと よけいなことを いった**ばかりに**、かのじょを おこらせて しまった。)  
-   (Because I said one unnecessary thing, I ended up making her angry.)
+### Unusual Fact:
+What makes ばかりに stand out is its emphasis on the **unfortunate or unintended nature** of the consequence. It conveys a sense of regret, making it a powerful expression in conversations about mistakes or missed opportunities.
 
 ---
 
-### 5. **ぶりに: for the first time in**
+# ぶりに
 
-Meaning:
+**Meaning:** ぶりに (buri ni) means "for the first time in." It is used to express that something has not happened in a long time.
 
-"ぶりに" expresses that something is happening for the first time in a certain period of time.
+### Comparison:
+- **Similar Grammar:** It can be compared to **以来 (irai)**, which also means "since." However, ぶりに focuses on the duration of time that has passed since a specific event.
 
-Comparison:
+### Example Sentences:
+1. 彼に会うのは三年ぶりだ。  
+   (かれにあうのはさんねんぶりだ。)  
+   "It's been three years since I last saw him."
 
-- **以来 (いらい):** Similar, but "以来" focuses on the fact that something hasn’t happened **since** a specific point, while "ぶりに" emphasizes the first occurrence after a long time.
-- **～から:** Indicates the starting point of time, while "ぶりに" focuses on the gap or absence.
+2. 旅行に行くのは一ヶ月ぶりに楽しみだ。  
+   (りょこうにいくのはいっかげつぶりにたのしみだ。)  
+   "I'm excited to go on a trip for the first time in a month."
 
-Examples:
+3. 彼女が料理を作るのは二年ぶりだ。  
+   (かのじょがりょうりをつくるのはにねんぶりだ。)  
+   "It's been two years since she last cooked."
 
-1. 三年**ぶりに**彼に会った。  
-   (さんねん**ぶりに**かれに あった。)  
-   (I met him for the first time in three years.)
-
-2. 久し**ぶりに**故郷に帰った。  
-   (ひさし**ぶりに**こきょうに かえった。)  
-   (I returned to my hometown for the first time in a long while.)
-
-3. 一ヶ月**ぶりに**友達と食事した。  
-   (いっかげつ**ぶりに**ともだちと しょくじした。)  
-   (I had a meal with my friend for the first time in a month.)
+### Unusual Fact:
+An unusual aspect of ぶりに is how it can evoke nostalgia and longing for the past. This emotional connection to the time elapsed makes it a poignant expression in conversations about reunions or memorable events.
 
 ---
 
-### 6. **ちっとも～ない: not at all, not in the least**
+# ちっとも～ない
 
-Meaning:
+**Meaning:** ちっとも～ない (chitto mo~nai) means "not at all" or "not in the least." It emphasizes the complete absence or negation of something.
 
-"ちっとも" is used with a negative form of a verb to express that something doesn’t happen **at all**.
+### Comparison:
+- **Similar Grammar:** It can be compared to **全然 (zenzen)**, which also means "not at all." However, ちっとも carries a softer nuance, often implying disappointment or surprise at the lack of something.
 
-Comparison:
+### Example Sentences:
+1. ちっとも面白くない映画だった。  
+   (ちっともおもしろくないえいがだった。)  
+   "It was a movie that wasn't interesting at all."
 
-- **全然～ない (ぜんぜん～ない):** Both mean "not at all," but "ちっとも" is more emphatic and often used in spoken language.
-- **全く～ない (まったく～ない):** A more formal way to say "not at all."
+2. 彼はちっとも勉強していない。  
+   (かれはちっともべんきょうしていない。)  
+   "He is not studying at all."
 
-Examples:
+3. ちっとも疲れていないのに、寝てしまった。  
+   (ちっともつかれていないのに、ねてしまった。)  
+   "I fell asleep even though I wasn't tired at all."
 
-1. この映画は**ちっとも**面白く**ない**。  
-   (この えいがは **ちっとも** おもしろく**ない**。)  
-   (This movie is not interesting at all.)
-
-2. 彼は**ちっとも**疲れて**いない**ようだ。  
-   (かれは **ちっとも** つかれて**いない** ようだ。)  
-   (He doesn’t seem tired at all.)
-
-3. 新しい仕事が**ちっとも**難しく**ない**。  
-   (あたらしい しごとが **ちっとも** むずかしく**ない**。)  
-   (The new job is not difficult at all.)
+### Unusual Fact:
+An interesting point about ちっとも is its ability to convey a sense of disbelief or frustration regarding the lack of something expected, making it a powerful tool in expressing disappointment.
 
 ---
 
-### 7. **だけあって: …being the case, precisely because**
+# だけあって
 
-Meaning:
+**Meaning:** だけあって (dake atte) means "being the case" or "precisely because." It is used to indicate that a certain quality or situation is a direct result of a previously stated reason.
 
-"だけあって" is used to express that something is exactly as expected because of a specific reason or characteristic. It’s often used to praise someone or something, showing that a result matches expectations.
+### Comparison:
+- **Similar Grammar:** It can be compared to **だけに (dake ni)**, which also emphasizes a reason. However, だけあって often highlights a positive outcome or quality resulting from the cause.
 
-Comparison:
+### Example Sentences:
+1. 彼はプロだけあって、仕事が早い。  
+   (かれはぷろだけあって、しごとがはやい。)  
+   "He is fast at his work, being a professional."
 
-- **だからこそ:** Both express a result based on a reason, but "だからこそ" emphasizes the importance of the cause, while "だけあって" is more neutral and evaluative.
-- **おかげで:** This emphasizes positive outcomes, while "だけあって" can express both positive and neutral results.
+2. このレストランは人気だけあって、美味しい。  
+   (このれすとらんはにんきだけあって、おいしい。)  
+   "This restaurant is delicious, precisely because it’s popular."
 
-Examples:
+3. 彼女は経験が豊富だけあって
 
-1. 彼は経験が豊富な**だけあって**、対応が早い。  
-   (かれは けいけんが ほうふな**だけあって**、たいおうが はやい。)  
-   (As expected of someone with a lot of experience, his response is quick.)
+、頼りになる。  
+   (かのじょはけいけんがほうふだけあって、たよりになる。)  
+   "She is reliable, being the case that she has rich experience."
 
-2. このレストランは高い**だけあって**、料理がとても美味しい。  
-   (この れすとらんは たかい**だけあって**、りょうりが とても おいしい。)  
-   (As expected from an expensive restaurant, the food is very delicious.)
-
-3. この車は高級車な**だけあって**、乗り心地がいい。  
-   (この くるまは こうきゅうしゃな**だけあって**、のりごこちが いい。)  
-   (As expected of a luxury car, the ride is comfortable.)
-
----
-
-### 8. **だけでなく: not only… but also**
-
-Meaning:
-
-"だけでなく" is used to express that something is **not only** one thing, but **also** another. It’s used to connect two statements and emphasize that there are additional factors.
-
-Comparison:
-
-- **ばかりでなく:** Both mean "not only… but also," but "ばかりでなく" tends to sound slightly more formal.
-- **に加えて (にくわえて):** Both structures add extra information, but "に加えて" focuses more on **adding** something, while "だけでなく" emphasizes that there is **more** than just one aspect.
-
-Examples:
-
-1. 彼は日本語**だけでなく**、英語も話せる。  
-   (かれは にほんご**だけでなく**、えいごも はなせる。)  
-   (He can speak not only Japanese but also English.)
-
-2. その映画は面白い**だけでなく**、感動的だった。  
-   (その えいがは おもしろい**だけでなく**、かんどうてきだった。)  
-   (The movie was not only interesting but also moving.)
-
-3. この本は子供**だけでなく**、大人も楽しめる。  
-   (この ほんは こども**だけでなく**、おとなも たのしめる。)  
-   (This book can be enjoyed not only by children but also by adults.)
+### Unusual Fact:
+What makes だけあって unique is its ability to create a strong correlation between cause and effect. It can evoke a sense of **justified expectations**, enhancing the reader’s understanding of the situation.
 
 ---
 
-### 9. **だけましだ: one should feel grateful for**
+# だけでなく
 
-Meaning:
+**Meaning:** だけでなく (dake de naku) means "not only... but also." It is used to connect two related ideas, emphasizing that both are true.
 
-"だけましだ" is used to express that **one should be grateful** for a situation, even if it’s not ideal. It emphasizes that things could have been worse.
+### Comparison:
+- **Similar Grammar:** It can be compared to **だけじゃなく (dake janaku)**, which carries a similar meaning. However, だけでなく is often seen as more formal.
 
-Comparison:
+### Example Sentences:
+1. 彼は英語だけでなく、日本語も話せる。  
+   (かれはえいごだけでなく、にほんごもはなせる。)  
+   "He can speak not only English but also Japanese."
 
-- **おかげで:** While both express positive outcomes, "だけましだ" emphasizes relief or gratitude for a situation not being worse, whereas "おかげで" focuses on a cause for a positive result.
-- **まだいい:** This is a more casual version that conveys "it’s still okay," while "だけましだ" sounds more structured and formal.
+2. この映画は面白いだけでなく、感動的でもある。  
+   (このえいがはおもしろいだけでなく、かんどうてきでもある。)  
+   "This movie is not only interesting but also moving."
 
-Examples:
+3. 彼女は料理だけでなく、掃除も得意だ。  
+   (かのじょはりょうりだけでなく、そうじもとくいだ。)  
+   "She is good at not only cooking but also cleaning."
 
-1. 今日は寒いが、雪が降らない**だけましだ**。  
-   (きょうは さむいが、ゆきが ふらない**だけましだ**。)  
-   (It’s cold today, but at least it’s not snowing.)
-
-2. 給料が少ないが、仕事がある**だけましだ**。  
-   (きゅうりょうが すくないが、しごとが ある**だけましだ**。)  
-   (The salary is low, but at least I have a job.)
-
-3. このアパートは狭いけれど、駅に近い**だけましだ**。  
-   (この あぱーとは せまいけれど、えきに ちかい**だけましだ**。)  
-   (This apartment is small, but at least it's close to the station.)
+### Unusual Fact:
+An interesting aspect of だけでなく is its **inclusive nature**; it emphasizes the idea that there is always more than meets the eye, making it a powerful expression to highlight additional qualities or attributes.
 
 ---
 
-### 10. **だけに: …being the case, precisely because**
+# だけましだ
 
-Meaning:
+**Meaning:** だけましだ (dake mashi da) means "one should feel grateful for." It expresses relief or gratitude regarding a situation that could have been worse.
 
-"だけに" is used to express that because something is the case, it leads to a particular consequence, often emphasizing that the outcome is **precisely because** of a certain reason.
+### Comparison:
+- **Similar Grammar:** It can be compared to **幸い (saiwai)**, which means "fortunately." However, だけましだ emphasizes a sense of gratitude despite less-than-ideal circumstances.
 
-Comparison:
+### Example Sentences:
+1. 雨が降っていないだけましだ。  
+   (あめがふっていないだけましだ。)  
+   "At least it’s not raining."
 
-- **からこそ:** Both emphasize a reason for something, but "だけに" often highlights a consequence that is closely tied to the reason, while "からこそ" emphasizes the strength or importance of the cause.
-- **ゆえに:** This is a more formal version of "だけに," used in writing and formal speech.
+2. 病気になったが、軽い症状だけましだ。  
+   (びょうきになったが、かるいしょうじょうだけましだ。)  
+   "I got sick, but at least the symptoms are mild."
 
-Examples:
+3. 仕事が忙しいが、給料が良いだけましだ。  
+   (しごとがいそがしいが、きゅうりょうがよいだけましだ。)  
+   "I’m busy with work, but at least the pay is good."
 
-1. 彼は優しい人な**だけに**、みんなに信頼されている。  
-   (かれは やさしいひとな**だけに**、みんなに しんらいされている。)  
-   (Because he is a kind person, everyone trusts him.)
-
-2. この料理は材料が新鮮な**だけに**、美味しい。  
-   (この りょうりは ざいりょうが しんせんな**だけに**、おいしい。)  
-   (This dish is delicious because the ingredients are fresh.)
-
-3. 彼女は一生懸命勉強した**だけに**、試験に合格して本当に嬉しそうだ。  
-   (かのじょは いっしょうけんめい べんきょうした**だけに**、しけんに ごうかくして ほんとうに うれしそうだ。)  
-   (Because she studied so hard, she looks really happy to have passed the exam.)
+### Unusual Fact:
+What makes だけましだ unique is its inherent **optimism** in the face of adversity. It encourages a perspective that finds a silver lining, which can be uplifting during challenging times.
 
 ---
 
-### 11. **だけのことはある: no wonder, it’s not surprising that**
+# だけに
 
-Meaning:
+**Meaning:** だけに (dake ni) means "being the case" or "precisely because." It emphasizes a reason or cause, highlighting its importance in the situation.
 
-"だけのことはある" is used to express that something is **no surprise** given the circumstances or effort involved. It often conveys admiration or approval, emphasizing that the outcome is deserved or expected.
+### Comparison:
+- **Similar Grammar:** It can be compared to **だけあって (dake atte)**, which also indicates a reason. However, だけに often carries a heavier emotional weight, often used in contexts that involve expectations or disappointments.
 
-Comparison:
+### Example Sentences:
+1. 彼は努力しただけに、成功した。  
+   (かれはどりょくしただけに、せいこうした。)  
+   "He succeeded precisely because he worked hard."
 
-- **さすが:** Both express admiration or approval, but "さすが" is a shorter, more common expression, while "だけのことはある" sounds more formal or reflective.
-- **当然:** This is a more direct way to say "it’s only natural," but "だけのことはある" implies a more appreciative tone.
+2. この料理は手間がかかっただけに、美味しい。  
+   (このりょうりはてまがかかっただけに、おいしい。)  
+   "This dish is delicious because it took so much effort."
 
-Examples:
+3. 彼女は優秀なだけに、周りからの期待が高い。  
+   (かのじょはゆうしゅうなだけに、まわりからのきたいがたかい。)  
+   "She is expected to do well because she is excellent."
 
-1. この家は広くてきれいだ。高かった**だけのことはある**。  
-   (この いえは ひろくて きれいだ。たかかった**だけのことはある**。)  
-   (This house is spacious and beautiful. No wonder it was expensive.)
-
-2. 彼は毎日練習している。強い**だけのことはある**。  
-   (かれは まいにち れんしゅうしている。つよい**だけのことはある**。)  
-   (He practices every day. No wonder he’s strong.)
-
-3. このレストランは人気がある。美味しい**だけのことはある**。  
-   (この れすとらんは にんきがある。おいしい**だけのことはある**。)  
-   (This restaurant is popular. No wonder the food is delicious.)
+### Unusual Fact:
+A fascinating aspect of だけに is how it often conveys a **sense of pressure or expectation** that comes with high standards, making it a poignant expression in discussions about achievements and performance.
 
 ---
 
-### 12. **だけは: to do all that one can**
+# だけのことはある
 
-Meaning:
+**Meaning:** だけのことはある (dake no koto wa aru) means "no wonder" or "it’s not surprising that." It is used to express that a certain outcome is expected based on the circumstances.
 
-"だけは" is used to express that someone **does all they can** within a certain limit or situation, often with a sense of obligation or effort.
+### Comparison:
+- **Similar Grammar:** It can be compared to **当然 (touzen)**, which also conveys the meaning of something being expected. However, だけのことはある often includes an element of admiration or acknowledgment of the reason behind the expectation.
 
-Comparison:
+### Example Sentences:
+1. 彼は努力しているだけのことはある、成功した。  
+   (かれはどりょくしているだけのことはある、せいこうした。)  
+   "No wonder he succeeded; he has been putting in effort."
 
-- **できる限り (できるかぎり):** Both mean "as much as one can," but "だけは" emphasizes that the person has done what they can, while "できる限り" implies that one is still striving to do more.
-- **せめて:** This implies doing the **minimum** necessary, whereas "だけは" implies doing everything possible within a limit.
+2. このレストランは高いだけのことはある、美味しい。  
+   (このれすとらんはたかいだけのことはある、おいしい。)  
+   "It’s not surprising that this restaurant is delicious; it’s expensive."
 
-Examples:
+3. 彼女は天才だけのことはある、すぐに解けた。  
+   (かのじょはてんさいだけのことはある、すぐにとけた。)  
+   "No wonder she's a genius; she solved it immediately."
 
-1. できる**だけは**やったので、あとは結果を待つしかない。  
-   (できる**だけは**やったので、あとは けっかを まつしかない。)  
-   (I did all I could, so now I just have to wait for the results.)
-
-2. 見る**だけは**見たが、内容はよく分からなかった。  
-   (みる**だけは**みたが、ないようは よく わからなかった。)  
-   (I did watch it, but I didn’t really understand the content.)
-
-3. 言う**だけは**言ったけど、相手がどう思うかはわからない。  
-   (いう**だけは**いったけど、あいてが どう お
-
-もうかは わからない。)  
-   (I did say it, but I don’t know how the other person will feel about it.)
+### Unusual Fact:
+An interesting feature of だけのことはある is how it inherently carries **admiration** for the effort or quality that justifies the outcome, making it a powerful expression of respect and acknowledgment.
 
 ---
+
+# だけは
+
+**Meaning:** だけは (dake wa) means "to do all that one can." It expresses the idea of doing one's utmost or to a certain extent in a particular situation.
+
+### Comparison:
+- **Similar Grammar:** It can be compared to **せめて (semate)**, which means "at least." However, だけは emphasizes the **effort** put forth, while せめて suggests a minimum expectation.
+
+### Example Sentences:
+1. 彼女は自分の仕事だけはきちんとやった。  
+   (かのじょはじぶんのしごとだけはきちんとやった。)  
+   "She did her job properly, at least."
+
+2. 友達のために、これだけは助ける。  
+   (ともだちのために、これだけはたすける。)  
+   "I’ll do at least this much to help my friend."
+
+3. 明日の試験に向けて、勉強だけはしている。  
+   (あしたのしけんにむけて、べんきょうだけはしている。)  
+   "I'm at least studying for tomorrow's exam."
+
+### Unusual Fact:
+What makes だけは noteworthy is its implication that while one might not do everything, the effort put forth is still significant. It highlights a sense of **commitment** to doing what is necessary within one’s limitations.
 
 
 だって (datte): because, but
