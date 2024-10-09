@@ -1,26 +1,13 @@
-
-
-あるいは: or, possibly
-ばかり: about, approximately
-ばかりだ: continue to
-ばかりに: because, on account of
-ぶりに: for the first time in
-ちっとも～ない: not at all, not in the least
-
-Sure! Let's break down each JLPT N2 grammar point, provide comparisons to similar grammar structures, and include examples with **furigana** (no romaji) for clarity.
-
----
-
 ### 1. **あるいは: or, possibly**
 
-#### Meaning:
+Meaning:
 "あるいは" is used to indicate two or more alternatives or possibilities, equivalent to "or" or "possibly." It's slightly more formal than other ways to say "or."
 
-#### Comparison:
+Comparison:
 - **または:** Both mean "or," but "あるいは" is more formal and can suggest uncertainty or possibility.
 - **もしくは:** Also means "or," but is used more in spoken language and informal contexts.
 
-#### Examples:
+Examples:
 1. 電車で行くか、**あるいは**バスを使うか考え中です。  
    (でんしゃで いくか、**あるいは** ばすを つかうか かんがえちゅうです。)  
    (I'm thinking about whether to take the train or possibly use the bus.)
