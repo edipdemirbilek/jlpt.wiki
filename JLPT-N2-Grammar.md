@@ -130,7 +130,7 @@ An unusual aspect of ぶりに is how it can evoke nostalgia and longing for the
 **Comparison:**
 - **Similar Grammar:** It can be compared to **全然 (zenzen)**, which also means "not at all." However, ちっとも carries a softer nuance, often implying disappointment or surprise at the lack of something.
 
-### Example Sentences:
+**Example Sentences:**
 1. ちっとも面白くない映画だった。  
    (ちっともおもしろくないえいがだった。)  
    "It was a movie that wasn't interesting at all."
