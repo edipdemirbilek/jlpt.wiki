@@ -27,14 +27,14 @@ Examples:
 
 ### 2. **ばかり: about, approximately**
 
-##### Meaning:
+###### Meaning:
 "ばかり" means "about" or "approximately" when used with numbers or quantities. It gives a rough estimation.
 
-##### Comparison:
+###### Comparison:
 - **ぐらい／くらい:** Both mean "about," but "ばかり" can sometimes have a softer or more vague feel.
 - **ほど:** "ほど" emphasizes a degree or extent and is used more in comparisons.
 
-##### Examples:
+###### Examples:
 1. 彼は毎日2時間**ばかり**運動している。  
    (かれは まいにち にじかん**ばかり** うんどうしている。)  
    (He exercises for about two hours every day.)
