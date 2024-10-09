@@ -1,13 +1,13 @@
-暴れる (abareru): to act violently; to rage; to struggle; to be riotous​
-溢れる (afureru): to overflow; to brim over; to flood
-愛着 (aichaku): attachment; love; covetous affection​
-合間 (aima): interval; break; pause; spare moment​
-曖昧 (aimai): vague; ambiguous; unclear​
-愛らしい (airashii): pretty; charming; lovely; adorable
-愛社 (aisha): devotion to one’s company​
-相性 (aishou): affinity; compatibility​
-相次いで (aitsuide): one after the other; successively​
-愛用 (aiyou): favorite; habitually used​
+* 暴れる (abareru): to act violently; to rage; to struggle; to be riotous​
+* 溢れる (afureru): to overflow; to brim over; to flood
+* 愛着 (aichaku): attachment; love; covetous affection​
+* 合間 (aima): interval; break; pause; spare moment​
+* 曖昧 (aimai): vague; ambiguous; unclear​
+* 愛らしい (airashii): pretty; charming; lovely; adorable
+* 愛社 (aisha): devotion to one’s company​
+* 相性 (aishou): affinity; compatibility​
+* 相次いで (aitsuide): one after the other; successively​
+* 愛用 (aiyou): favorite; habitually used​
 洗い出す (araidasu): to reveal something by washing the surface​; to bring to light; to reveal by investigation​
 和やか (nagoyaka): mild; calm; gentle; quiet; congenial; amicable; amiable; friendly; genial; harmonious; peaceful​
 渋い (shibui): astringent; bitter; puckery; rough; harsh; tart​; austere; elegant (and unobtrusive); refined; quiet (and simple); sober; sombre; subdued; tasteful (in a quiet way); understated​; sour (look); glum; grim; sullen; sulky​
