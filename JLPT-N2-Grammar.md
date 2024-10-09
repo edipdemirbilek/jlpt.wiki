@@ -6,6 +6,155 @@
 ばかりに: because, on account of
 ぶりに: for the first time in
 ちっとも～ない: not at all, not in the least
+
+Sure! Let's break down each JLPT N2 grammar point, provide comparisons to similar grammar structures, and include examples with **furigana** (no romaji) for clarity.
+
+---
+
+### 1. **あるいは: or, possibly**
+
+#### Meaning:
+"あるいは" is used to indicate two or more alternatives or possibilities, equivalent to "or" or "possibly." It's slightly more formal than other ways to say "or."
+
+#### Comparison:
+- **または:** Both mean "or," but "あるいは" is more formal and can suggest uncertainty or possibility.
+- **もしくは:** Also means "or," but is used more in spoken language and informal contexts.
+
+#### Examples:
+1. 電車で行くか、**あるいは**バスを使うか考え中です。  
+   (でんしゃで いくか、**あるいは** ばすを つかうか かんがえちゅうです。)  
+   (I'm thinking about whether to take the train or possibly use the bus.)
+
+2. コーヒー**あるいは**紅茶をお選びください。  
+   (こーひー **あるいは** こうちゃを おえらびください。)  
+   (Please choose either coffee or tea.)
+
+3. 彼は忙しいから、**あるいは**来ないかもしれない。  
+   (かれは いそがしいから、**あるいは** こないかもしれない。)  
+   (He’s busy, so he might possibly not come.)
+
+---
+
+### 2. **ばかり: about, approximately**
+
+#### Meaning:
+"ばかり" means "about" or "approximately" when used with numbers or quantities. It gives a rough estimation.
+
+#### Comparison:
+- **ぐらい／くらい:** Both mean "about," but "ばかり" can sometimes have a softer or more vague feel.
+- **ほど:** "ほど" emphasizes a degree or extent and is used more in comparisons.
+
+#### Examples:
+1. 彼は毎日2時間**ばかり**運動している。  
+   (かれは まいにち にじかん**ばかり** うんどうしている。)  
+   (He exercises for about two hours every day.)
+
+2. この公園には50人**ばかり**の人がいる。  
+   (この こうえんには ごじゅうにん**ばかり**の ひとが いる。)  
+   (There are about 50 people in this park.)
+
+3. 最近は食べ物の値段が高くて、千円**ばかり**じゃ足りない。  
+   (さいきんは たべものの ねだんが たかくて、せんえん**ばかり**じゃ たりない。)  
+   (Recently, food prices have gone up, and about 1000 yen is not enough.)
+
+---
+
+### 3. **ばかりだ: continue to**
+
+#### Meaning:
+"ばかりだ" is used to express something continuing to happen in a certain direction, often implying a negative situation that is worsening.
+
+#### Comparison:
+- **一方だ (いっぽうだ):** Similar in meaning, expressing that something is continuing in one direction, often negative.
+- **だけだ:** More neutral, stating that only one thing remains or is happening.
+
+#### Examples:
+1. 最近、物価は上がる**ばかりだ**。  
+   (さいきん、ぶっかは あがる**ばかりだ**。)  
+   (Recently, prices keep going up.)
+
+2. 彼の健康は悪くなる**ばかりだ**。  
+   (かれの けんこうは わるくなる**ばかりだ**。)  
+   (His health is only getting worse.)
+
+3. 問題は増える**ばかりだ**。  
+   (もんだいは ふえる**ばかりだ**。)  
+   (The problems are just increasing.)
+
+---
+
+### 4. **ばかりに: because, on account of**
+
+#### Meaning:
+"ばかりに" is used to express that something happened **because** of a specific reason, often leading to an unexpected or undesirable result.
+
+#### Comparison:
+- **からこそ:** Both emphasize a cause, but "ばかりに" often suggests that the result is unfortunate or unexpected, while "からこそ" emphasizes a positive or justified outcome.
+- **ために:** Used to express a reason or cause, but "ばかりに" focuses on regret or negative consequences.
+
+#### Examples:
+1. 彼がミスをした**ばかりに**、計画が台無しになった。  
+   (かれが みすを した**ばかりに**、けいかくが だいなしに なった。)  
+   (Because he made a mistake, the plan was ruined.)
+
+2. お金がなかった**ばかりに**、旅行に行けなかった。  
+   (おかねが なかった**ばかりに**、りょこうに いけなかった。)  
+   (Because I didn’t have money, I couldn’t go on the trip.)
+
+3. 一言余計なことを言った**ばかりに**、彼女を怒らせてしまった。  
+   (ひとこと よけいなことを いった**ばかりに**、かのじょを おこらせて しまった。)  
+   (Because I said one unnecessary thing, I ended up making her angry.)
+
+---
+
+### 5. **ぶりに: for the first time in**
+
+#### Meaning:
+"ぶりに" expresses that something is happening for the first time in a certain period of time.
+
+#### Comparison:
+- **以来 (いらい):** Similar, but "以来" focuses on the fact that something hasn’t happened **since** a specific point, while "ぶりに" emphasizes the first occurrence after a long time.
+- **～から:** Indicates the starting point of time, while "ぶりに" focuses on the gap or absence.
+
+#### Examples:
+1. 三年**ぶりに**彼に会った。  
+   (さんねん**ぶりに**かれに あった。)  
+   (I met him for the first time in three years.)
+
+2. 久し**ぶりに**故郷に帰った。  
+   (ひさし**ぶりに**こきょうに かえった。)  
+   (I returned to my hometown for the first time in a long while.)
+
+3. 一ヶ月**ぶりに**友達と食事した。  
+   (いっかげつ**ぶりに**ともだちと しょくじした。)  
+   (I had a meal with my friend for the first time in a month.)
+
+---
+
+### 6. **ちっとも～ない: not at all, not in the least**
+
+#### Meaning:
+"ちっとも" is used with a negative form of a verb to express that something doesn’t happen **at all**.
+
+#### Comparison:
+- **全然～ない (ぜんぜん～ない):** Both mean "not at all," but "ちっとも" is more emphatic and often used in spoken language.
+- **全く～ない (まったく～ない):** A more formal way to say "not at all."
+
+#### Examples:
+1. この映画は**ちっとも**面白く**ない**。  
+   (この えいがは **ちっとも** おもしろく**ない**。)  
+   (This movie is not interesting at all.)
+
+2. 彼は**ちっとも**疲れて**いない**ようだ。  
+   (かれは **ちっとも** つかれて**いない** ようだ。)  
+   (He doesn’t seem tired at all.)
+
+3. 新しい仕事が**ちっとも**難しく**ない**。  
+   (あたらしい しごとが **ちっとも** むずかしく**ない**。)  
+   (The new job is not difficult at all.)
+
+---
+
 だけあって: …being the case, precisely because
 だけでなく: not only… but also
 だけましだ: one should feel grateful for
