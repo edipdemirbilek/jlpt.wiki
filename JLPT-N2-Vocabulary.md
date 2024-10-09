@@ -8,8 +8,6 @@
 相性 (aishou): affinity; compatibility​
 相次いで (aitsuide): one after the other; successively​
 愛用 (aiyou): favorite; habitually used​
-
-
 洗い出す (araidasu): to reveal something by washing the surface​; to bring to light; to reveal by investigation​
 和やか (nagoyaka): mild; calm; gentle; quiet; congenial; amicable; amiable; friendly; genial; harmonious; peaceful​
 渋い (shibui): astringent; bitter; puckery; rough; harsh; tart​; austere; elegant (and unobtrusive); refined; quiet (and simple); sober; sombre; subdued; tasteful (in a quiet way); understated​; sour (look); glum; grim; sullen; sulky​
@@ -30,6 +28,8 @@
 まぶた: eyelid; eyelids​
 受講 (jukou): taking (attending) lectures​
 意外性 (igaisei): unpredictability; element of surprise​
+
+
 
 
 臆病 (okubyou): cowardly; timid; easily frightened​
