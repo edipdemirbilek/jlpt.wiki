@@ -2,10 +2,10 @@
 
 **Meaning:** あるいは (aruiwa) means "or" or "possibly." It is used to present alternative options or possibilities. 
 
-### Comparison:
+**Comparison:**
 - **Similar Grammar:** あるいは is similar to **または (mata wa)**, which also means "or." However, あるいは is often used in more formal contexts and can indicate uncertainty or a broader range of possibilities, while または is more straightforward.
 
-### Example Sentences:
+**Example Sentences:**
 1. 明日、雨が降るか、あるいは晴れるかもしれません。  
    (あした、あめがふるか、あるいははれるかもしれません。)  
    "Tomorrow, it might rain or it might be sunny."
@@ -18,7 +18,7 @@
    (あのえいがは、おもしろいか、あるいはたいくつだ。)  
    "That movie is either interesting or boring."
 
-### Unusual Fact:
+**Unusual Fact:**
 Something unusual about あるいは is its ability to suggest a sense of uncertainty. Unlike the more definitive choices presented by または, あるいは can imply that both options are possible but not guaranteed, making it a nuanced choice in conversation.
 
 ---
@@ -27,10 +27,10 @@ Something unusual about あるいは is its ability to suggest a sense of uncert
 
 **Meaning:** ばかり (bakari) can mean "about" or "approximately" when used with a noun to indicate a rough estimate of quantity or time.
 
-### Comparison:
+**Comparison:**
 - **Similar Grammar:** ばかり can be compared to **ごろ (goro)**, which also indicates an approximation. However, ごろ is primarily used with time, while ばかり can refer to both quantity and time.
 
-### Example Sentences:
+**Example Sentences:**
 1. 彼は一時間ばかり待った。  
    (かれはいちじかんばかりまった。)  
    "He waited for about an hour."
@@ -43,7 +43,7 @@ Something unusual about あるいは is its ability to suggest a sense of uncert
    (きのうはさんじゅうにんばかりきました。)  
    "About thirty people came yesterday."
 
-### Unusual Fact:
+**Unusual Fact:**
 The unusual aspect of ばかり is that it can also imply a sense of excess or overabundance when used with certain contexts, giving it a nuanced flavor beyond simple approximation.
 
 ---
@@ -52,10 +52,10 @@ The unusual aspect of ばかり is that it can also imply a sense of excess or o
 
 **Meaning:** ばかりだ (bakari da) means "continue to" or "only." It is used to express a situation that is either continuously occurring or limited to a specific action or state.
 
-### Comparison:
+**Comparison:**
 - **Similar Grammar:** It is similar to **一方だ (ippou da)**, which means "is continuing" or "is getting more." However, 一方だ usually indicates a negative trend, while ばかりだ can be neutral or even positive depending on the context.
 
-### Example Sentences:
+**Example Sentences:**
 1. 彼は仕事ばかりしている。  
    (かれはしごとばかりしている。)  
    "He is only working."
@@ -68,7 +68,7 @@ The unusual aspect of ばかり is that it can also imply a sense of excess or o
    (このプロジェクトは、じかんがかかるばかりだ。)  
    "This project just continues to take time."
 
-### Unusual Fact:
+**Unusual Fact:**
 An interesting point about ばかりだ is its ability to convey a sense of monotony or lack of variety, making it particularly useful in expressing frustration or discontent with a repetitive situation.
 
 ---
@@ -77,10 +77,10 @@ An interesting point about ばかりだ is its ability to convey a sense of mono
 
 **Meaning:** ばかりに (bakari ni) means "because of" or "on account of." It is used to indicate that a particular action or situation resulted in an unintended consequence.
 
-### Comparison:
+**Comparison:**
 - **Similar Grammar:** It can be compared to **ために (tame ni)**, which also means "because of" or "for the sake of." However, ために emphasizes intention and purpose, while ばかりに suggests that the consequence was unexpected or unfortunate.
 
-### Example Sentences:
+**Example Sentences:**
 1. 彼女は遅刻したばかりに、会議に参加できなかった。  
    (かのじょはちこくしたばかりに、かいぎにさんかできなかった。)  
    "She couldn't attend the meeting because she was late."
@@ -93,7 +93,7 @@ An interesting point about ばかりだ is its ability to convey a sense of mono
    (かれのあどばいすをむししたばかりに、しっぱいした。)  
    "I failed because I ignored his advice."
 
-### Unusual Fact:
+**Unusual Fact:**
 What makes ばかりに stand out is its emphasis on the **unfortunate or unintended nature** of the consequence. It conveys a sense of regret, making it a powerful expression in conversations about mistakes or missed opportunities.
 
 ---
@@ -102,10 +102,10 @@ What makes ばかりに stand out is its emphasis on the **unfortunate or uninte
 
 **Meaning:** ぶりに (buri ni) means "for the first time in." It is used to express that something has not happened in a long time.
 
-### Comparison:
+**Comparison:**
 - **Similar Grammar:** It can be compared to **以来 (irai)**, which also means "since." However, ぶりに focuses on the duration of time that has passed since a specific event.
 
-### Example Sentences:
+**Example Sentences:**
 1. 彼に会うのは三年ぶりだ。  
    (かれにあうのはさんねんぶりだ。)  
    "It's been three years since I last saw him."
@@ -118,7 +118,7 @@ What makes ばかりに stand out is its emphasis on the **unfortunate or uninte
    (かのじょがりょうりをつくるのはにねんぶりだ。)  
    "It's been two years since she last cooked."
 
-### Unusual Fact:
+**Unusual Fact:**
 An unusual aspect of ぶりに is how it can evoke nostalgia and longing for the past. This emotional connection to the time elapsed makes it a poignant expression in conversations about reunions or memorable events.
 
 ---
@@ -127,7 +127,7 @@ An unusual aspect of ぶりに is how it can evoke nostalgia and longing for the
 
 **Meaning:** ちっとも～ない (chitto mo~nai) means "not at all" or "not in the least." It emphasizes the complete absence or negation of something.
 
-### Comparison:
+**Comparison:**
 - **Similar Grammar:** It can be compared to **全然 (zenzen)**, which also means "not at all." However, ちっとも carries a softer nuance, often implying disappointment or surprise at the lack of something.
 
 ### Example Sentences:
@@ -143,7 +143,7 @@ An unusual aspect of ぶりに is how it can evoke nostalgia and longing for the
    (ちっともつかれていないのに、ねてしまった。)  
    "I fell asleep even though I wasn't tired at all."
 
-### Unusual Fact:
+**Unusual Fact:**
 An interesting point about ちっとも is its ability to convey a sense of disbelief or frustration regarding the lack of something expected, making it a powerful tool in expressing disappointment.
 
 ---
@@ -152,10 +152,10 @@ An interesting point about ちっとも is its ability to convey a sense of disb
 
 **Meaning:** だけあって (dake atte) means "being the case" or "precisely because." It is used to indicate that a certain quality or situation is a direct result of a previously stated reason.
 
-### Comparison:
+**Comparison:**
 - **Similar Grammar:** It can be compared to **だけに (dake ni)**, which also emphasizes a reason. However, だけあって often highlights a positive outcome or quality resulting from the cause.
 
-### Example Sentences:
+**Example Sentences:**
 1. 彼はプロだけあって、仕事が早い。  
    (かれはぷろだけあって、しごとがはやい。)  
    "He is fast at his work, being a professional."
@@ -164,13 +164,11 @@ An interesting point about ちっとも is its ability to convey a sense of disb
    (このれすとらんはにんきだけあって、おいしい。)  
    "This restaurant is delicious, precisely because it’s popular."
 
-3. 彼女は経験が豊富だけあって
-
-、頼りになる。  
+3. 彼女は経験が豊富だけあって、頼りになる。  
    (かのじょはけいけんがほうふだけあって、たよりになる。)  
    "She is reliable, being the case that she has rich experience."
 
-### Unusual Fact:
+**Unusual Fact:**
 What makes だけあって unique is its ability to create a strong correlation between cause and effect. It can evoke a sense of **justified expectations**, enhancing the reader’s understanding of the situation.
 
 ---
@@ -179,10 +177,10 @@ What makes だけあって unique is its ability to create a strong correlation 
 
 **Meaning:** だけでなく (dake de naku) means "not only... but also." It is used to connect two related ideas, emphasizing that both are true.
 
-### Comparison:
+**Comparison:**
 - **Similar Grammar:** It can be compared to **だけじゃなく (dake janaku)**, which carries a similar meaning. However, だけでなく is often seen as more formal.
 
-### Example Sentences:
+**Example Sentences:**
 1. 彼は英語だけでなく、日本語も話せる。  
    (かれはえいごだけでなく、にほんごもはなせる。)  
    "He can speak not only English but also Japanese."
@@ -195,7 +193,7 @@ What makes だけあって unique is its ability to create a strong correlation 
    (かのじょはりょうりだけでなく、そうじもとくいだ。)  
    "She is good at not only cooking but also cleaning."
 
-### Unusual Fact:
+**Unusual Fact:**
 An interesting aspect of だけでなく is its **inclusive nature**; it emphasizes the idea that there is always more than meets the eye, making it a powerful expression to highlight additional qualities or attributes.
 
 ---
@@ -204,10 +202,10 @@ An interesting aspect of だけでなく is its **inclusive nature**; it emphasi
 
 **Meaning:** だけましだ (dake mashi da) means "one should feel grateful for." It expresses relief or gratitude regarding a situation that could have been worse.
 
-### Comparison:
+**Comparison:**
 - **Similar Grammar:** It can be compared to **幸い (saiwai)**, which means "fortunately." However, だけましだ emphasizes a sense of gratitude despite less-than-ideal circumstances.
 
-### Example Sentences:
+**Example Sentences:**
 1. 雨が降っていないだけましだ。  
    (あめがふっていないだけましだ。)  
    "At least it’s not raining."
@@ -220,7 +218,7 @@ An interesting aspect of だけでなく is its **inclusive nature**; it emphasi
    (しごとがいそがしいが、きゅうりょうがよいだけましだ。)  
    "I’m busy with work, but at least the pay is good."
 
-### Unusual Fact:
+**Unusual Fact:**
 What makes だけましだ unique is its inherent **optimism** in the face of adversity. It encourages a perspective that finds a silver lining, which can be uplifting during challenging times.
 
 ---
@@ -229,10 +227,10 @@ What makes だけましだ unique is its inherent **optimism** in the face of ad
 
 **Meaning:** だけに (dake ni) means "being the case" or "precisely because." It emphasizes a reason or cause, highlighting its importance in the situation.
 
-### Comparison:
+**Comparison:**
 - **Similar Grammar:** It can be compared to **だけあって (dake atte)**, which also indicates a reason. However, だけに often carries a heavier emotional weight, often used in contexts that involve expectations or disappointments.
 
-### Example Sentences:
+**Example Sentences:**
 1. 彼は努力しただけに、成功した。  
    (かれはどりょくしただけに、せいこうした。)  
    "He succeeded precisely because he worked hard."
@@ -245,7 +243,7 @@ What makes だけましだ unique is its inherent **optimism** in the face of ad
    (かのじょはゆうしゅうなだけに、まわりからのきたいがたかい。)  
    "She is expected to do well because she is excellent."
 
-### Unusual Fact:
+**Unusual Fact:**
 A fascinating aspect of だけに is how it often conveys a **sense of pressure or expectation** that comes with high standards, making it a poignant expression in discussions about achievements and performance.
 
 ---
@@ -254,10 +252,10 @@ A fascinating aspect of だけに is how it often conveys a **sense of pressure 
 
 **Meaning:** だけのことはある (dake no koto wa aru) means "no wonder" or "it’s not surprising that." It is used to express that a certain outcome is expected based on the circumstances.
 
-### Comparison:
+**Comparison:**
 - **Similar Grammar:** It can be compared to **当然 (touzen)**, which also conveys the meaning of something being expected. However, だけのことはある often includes an element of admiration or acknowledgment of the reason behind the expectation.
 
-### Example Sentences:
+**Example Sentences:**
 1. 彼は努力しているだけのことはある、成功した。  
    (かれはどりょくしているだけのことはある、せいこうした。)  
    "No wonder he succeeded; he has been putting in effort."
@@ -270,7 +268,7 @@ A fascinating aspect of だけに is how it often conveys a **sense of pressure 
    (かのじょはてんさいだけのことはある、すぐにとけた。)  
    "No wonder she's a genius; she solved it immediately."
 
-### Unusual Fact:
+**Unusual Fact:**
 An interesting feature of だけのことはある is how it inherently carries **admiration** for the effort or quality that justifies the outcome, making it a powerful expression of respect and acknowledgment.
 
 ---
@@ -279,10 +277,10 @@ An interesting feature of だけのことはある is how it inherently carries 
 
 **Meaning:** だけは (dake wa) means "to do all that one can." It expresses the idea of doing one's utmost or to a certain extent in a particular situation.
 
-### Comparison:
+**Comparison:**
 - **Similar Grammar:** It can be compared to **せめて (semate)**, which means "at least." However, だけは emphasizes the **effort** put forth, while せめて suggests a minimum expectation.
 
-### Example Sentences:
+**Example Sentences:**
 1. 彼女は自分の仕事だけはきちんとやった。  
    (かのじょはじぶんのしごとだけはきちんとやった。)  
    "She did her job properly, at least."
@@ -295,7 +293,7 @@ An interesting feature of だけのことはある is how it inherently carries 
    (あしたのしけんにむけて、べんきょうだけはしている。)  
    "I'm at least studying for tomorrow's exam."
 
-### Unusual Fact:
+**Unusual Fact:**
 What makes だけは noteworthy is its implication that while one might not do everything, the effort put forth is still significant. It highlights a sense of **commitment** to doing what is necessary within one’s limitations.
 
 
