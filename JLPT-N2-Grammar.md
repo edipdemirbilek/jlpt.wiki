@@ -1,13 +1,16 @@
 ### 1. **あるいは: or, possibly**
 
 Meaning:
+
 "あるいは" is used to indicate two or more alternatives or possibilities, equivalent to "or" or "possibly." It's slightly more formal than other ways to say "or."
 
 Comparison:
+
 - **または:** Both mean "or," but "あるいは" is more formal and can suggest uncertainty or possibility.
 - **もしくは:** Also means "or," but is used more in spoken language and informal contexts.
 
 Examples:
+
 1. 電車で行くか、**あるいは**バスを使うか考え中です。  
    (でんしゃで いくか、**あるいは** ばすを つかうか かんがえちゅうです。)  
    (I'm thinking about whether to take the train or possibly use the bus.)
