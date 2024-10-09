@@ -28,10 +28,6 @@
 まぶた: eyelid; eyelids​
 受講 (jukou): taking (attending) lectures​
 意外性 (igaisei): unpredictability; element of surprise​
-
-
-
-
 臆病 (okubyou): cowardly; timid; easily frightened​
 多種多様 (tashutayou): a great variety of; diversity​
 雑談 (zatsudan): chatting; idle talk​
