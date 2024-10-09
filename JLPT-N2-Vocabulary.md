@@ -1,3 +1,88 @@
+### 1. **暴れる (あばれる): to act violently; to rage; to struggle; to be riotous**
+
+Similar Words:
+
+- **荒れる (あれる):** Refers to roughness or disorder, often used for describing weather, skin, or a situation getting out of control. "暴れる" involves aggressive, physical actions, while "荒れる" can be more abstract.
+- **騒ぐ (さわぐ):** Means to make noise or cause a commotion. It doesn’t necessarily involve violent behavior, unlike "暴れる."
+  
+Example Sentence:
+
+彼は酒を飲みすぎて**暴れた**。  
+(かれは さけを のみすぎて**あばれた**。)  
+(He drank too much and started acting violently.)
+
+Unusual Detail:
+
+The kanji "暴" is also used in words related to tyranny (暴君, ぼうくん). It makes sense that **暴れる** suggests "losing control," because historically, tyrants "暴君" often ruled with uncontrolled violence. Picture a tyrant going wild to remember this.
+
+---
+
+### 2. **溢れる (あふれる): to overflow; to brim over; to flood**
+
+Similar Words:
+
+- **漏れる (もれる):** Means "to leak." "溢れる" implies something overflowing beyond its capacity, while "漏れる" often describes something seeping out unintentionally.
+- **こぼれる:** This refers to things spilling over (like liquid from a cup), but unlike "溢れる," it doesn’t always imply flooding beyond capacity.
+
+Example Sentence:
+
+彼女の目から涙が**溢れて**いた。  
+(かのじょの めから なみだが **あふれて**いた。)  
+(Tears were overflowing from her eyes.)
+
+Unusual Detail:
+
+"溢" looks like a water kanji with something flying out. Imagine water literally bursting out of a container in all directions to stick the image of **溢れる** in your mind.
+
+---
+
+### 3. **愛着 (あいちゃく): attachment; love; covetous affection**
+
+#### Similar Words:
+- **執着 (しゅうちゃく):** Means "obsession" or "clinginess." "愛着" implies a warm, emotional attachment, while "執着" often has a negative connotation of being unable to let go.
+- **愛情 (あいじょう):** Refers to love or affection. "愛着" is a subtler form of attachment, while "愛情" is more intense and can be romantic or familial.
+
+#### Example Sentence:
+この古い時計に**愛着**がある。  
+(この ふるい とけいに **あいちゃく**が ある。)  
+(I’m emotionally attached to this old clock.)
+
+#### Unusual Detail:
+**愛着** combines "愛" (love) and "着" (to attach or wear). Picture a coat you love so much that you’re emotionally **attached** to it—it's literally "wearing love."
+
+---
+
+### 4. **合間 (あいま): interval; break; pause; spare moment**
+
+#### Similar Words:
+- **隙間 (すきま):** Refers to a gap or crack between objects. "合間" is more about a gap in time (e.g., between tasks), while "隙間" is a physical space.
+- **休憩 (きゅうけい):** Means a break or rest period, usually scheduled. "合間" can be a brief, unplanned pause.
+
+#### Example Sentence:
+仕事の**合間**にコーヒーを飲む。  
+(しごとの **あいま**に こーひーを のむ。)  
+(I drink coffee during a break from work.)
+
+#### Unusual Detail:
+**合間** can be imagined as the "合" (fit) of two periods of time with a break in the middle. Think of fitting puzzle pieces (work tasks) with a small break between them.
+
+---
+
+### 5. **曖昧 (あいまい): vague; ambiguous; unclear**
+
+#### Similar Words:
+- **不明確 (ふめいかく):** Means "unclear," but often has a stronger sense of being uncertain. "曖昧" suggests a deliberate lack of clarity or ambiguity.
+- **漠然 (ばくぜん):** Means "vague" or "hazy," often referring to concepts or thoughts that aren’t concrete. "曖昧" can also apply to statements or expressions.
+
+#### Example Sentence:
+彼の返事は**曖昧**だった。  
+(かれの へんじは **あいまい**だった。)  
+(His reply was vague.)
+
+#### Unusual Detail:
+**曖昧** is made of two kanji that look almost identical. This reflects the idea of **vagueness** and how it’s hard to tell things apart, just like the two characters. This visual similarity can help you remember the meaning!
+
+
 暴れる (abareru): to act violently; to rage; to struggle; to be riotous​
 
 溢れる (afureru): to overflow; to brim over; to flood
