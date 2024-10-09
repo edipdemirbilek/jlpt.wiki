@@ -1,9 +1,8 @@
 For Grammar:
 
-Explain following JLFP N2 grammar points to me.
+Explain following JLFP N2 grammar points to me. Explain each in details and compare with other similar grammars. Give 3 examples for each including furigana. Don't include any romaji. Also share something very unusual about this grammar so it will stick to my head. When I copy it, make sure only the title for the grammar is heading in markdown. everything else is in body, highlight when needed. 
 
-Explain each in details and compare with other similar grammars. 
 
-Give 3 examples for each including furigana.
+For Vocabulary:
 
-Don't include any romaji. 
+Explain following JLPT N2 vocabulary. For each mention other similar words with difference. Give 3 example sentences with furigana. Also share something very unusual about this word so it will stick to my head. When I copy it, make sure only the title for the word is heading in markdown. everything else is in body, highlight when needed. Don't include any romaji. 
