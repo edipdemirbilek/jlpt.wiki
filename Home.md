@@ -1,6 +1,6 @@
 For Grammar:
 
-Explain following JLFP N2 grammar points to me. Explain each in details and compare with other similar grammars. Give 3 examples for each including furigana. Don't include any romaji. Also share something very unusual about this grammar so it will stick to my head. When I copy it, make sure only the title for the grammar is heading in markdown. everything else is in body, highlight when needed. 
+Explain following JLFP N2 grammar points to me. Explain each in details and compare with other similar grammars. Give 3 examples for each with furigana. Don't include any romaji. Also share something very unusual about this grammar so it will stick to my head. When I copy it, make sure only the title for the grammar is heading in markdown. everything else is in body, highlight when needed. 
 
 
 For Vocabulary:
