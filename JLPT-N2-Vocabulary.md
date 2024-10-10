@@ -8,25 +8,26 @@
 * 相性 (aishou): affinity; compatibility​
 * 相次いで (aitsuide): one after the other; successively​
 * 愛用 (aiyou): favorite; habitually used​
-洗い出す (araidasu): to reveal something by washing the surface​; to bring to light; to reveal by investigation​
-和やか (nagoyaka): mild; calm; gentle; quiet; congenial; amicable; amiable; friendly; genial; harmonious; peaceful​
-渋い (shibui): astringent; bitter; puckery; rough; harsh; tart​; austere; elegant (and unobtrusive); refined; quiet (and simple); sober; sombre; subdued; tasteful (in a quiet way); understated​; sour (look); glum; grim; sullen; sulky​
-奥底 (okusoko): depths; bottom (of one’s heart)​
-根っこ (nekko): root (of a plant)​; stump (of a tree)​; root (of a problem, etc.); base; foundation; origin; source​
-打ち消す (uchikesu): to deny; to contradict​; to negate (esp. a sound); to drown out​
-養成 (yousei): training; education; development; cultivation​
-吸い取る (suitoru): to absorb; to squeeze (money)​
-試み (kokoromi): attempt; trial; experiment​; endeavour (endeavor); effort; venture; initiative​
-変わった (kawatta): another; different; various; particular; unusual; novel; peculiar
-指差す (yubisasu): to point at
-付近 (fukin): neighbourhood; neighborhood; vicinity; environs​
-数値 (suuchi): numerical value; numerics​; reading (on a meter, etc.)​
-売り上げ (uriage): amount sold; sales; proceeds; takings; turnover​
-点検 (tenken): inspection; examination; checking​
-会員証 (kaiinshou): membership card; membership certificate​
-隔 (kaku): every other; second; alternate​
-まぶた: eyelid; eyelids​
-受講 (jukou): taking (attending) lectures​
+* 洗い出す (araidasu): to reveal something by washing the surface​; to bring to light; to reveal by investigation​
+* 和やか (nagoyaka): mild; calm; gentle; quiet; congenial; amicable; amiable; friendly; genial; harmonious; peaceful​
+* 渋い (shibui): astringent; bitter; puckery; rough; harsh; tart​; austere; elegant (and unobtrusive); refined; quiet (and simple); sober; sombre; subdued; tasteful (in a quiet way); understated​; sour (look); glum; grim; sullen; sulky​
+* 奥底 (okusoko): depths; bottom (of one’s heart)​
+* 根っこ (nekko): root (of a plant)​; stump (of a tree)​; root (of a problem, etc.); base; foundation; origin; source​
+* 打ち消す (uchikesu): to deny; to contradict​; to negate (esp. a sound); to drown out​
+* 養成 (yousei): training; education; development; cultivation​
+* 吸い取る (suitoru): to absorb; to squeeze (money)​
+* 試み (kokoromi): attempt; trial; experiment​; endeavour (endeavor); effort; venture; initiative​
+* 変わった (kawatta): another; different; various; particular; unusual; novel; peculiar
+* 指差す (yubisasu): to point at
+* 付近 (fukin): neighbourhood; neighborhood; vicinity; environs​
+* 数値 (suuchi): numerical value; numerics​; reading (on a meter, etc.)​
+* 売り上げ (uriage): amount sold; sales; proceeds; takings; turnover​
+* 点検 (tenken): inspection; examination; checking​
+* 会員証 (kaiinshou): membership card; membership certificate​
+* 隔 (kaku): every other; second; alternate​
+* まぶた: eyelid; eyelids​
+* 受講 (jukou): taking (attending) lectures​
+
 意外性 (igaisei): unpredictability; element of surprise​
 臆病 (okubyou): cowardly; timid; easily frightened​
 多種多様 (tashutayou): a great variety of; diversity​
