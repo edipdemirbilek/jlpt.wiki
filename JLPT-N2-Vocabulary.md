@@ -27,9 +27,6 @@
 * 隔 (kaku): every other; second; alternate​
 * まぶた: eyelid; eyelids​
 * 受講 (jukou): taking (attending) lectures​
-
-Explain following JLPT N2 vocabulary. For each mention other similar words with difference. Give 3 example sentences for each entry and provide hiragana for each sentence. Also share 3 interesting things about this word so it will stick to my head. Ideally one interesting thing about. the kanji/writing, another thing about the meaning/reading, and one thing about the etymology. But feel free to mention something else if that is more important. When I copy it, make sure only the title for the word is heading in markdown. everything else is in body, highlight when needed. Don't include any romaji.
-
 * 意外性 (igaisei): unpredictability; element of surprise​
 * 臆病 (okubyou): cowardly; timid; easily frightened​
 * 多種多様 (tashutayou): a great variety of; diversity​
@@ -60,6 +57,9 @@ Explain following JLPT N2 vocabulary. For each mention other similar words with 
 * 分別 (bunbetsu): separation (e.g. of rubbish when recycling); classification; discrimination; division; distinction​
 * 取り組み (torikumi): bout (in sports, etc.); match; effort; initiative; dealing with; grappling with; wrestling with​
 * 体制 (taisei): order; system; structure; set-up; organization; organisation​
+
+Explain following JLPT N2 vocabulary. For each mention other similar words with difference. Give 3 example sentences for each entry and provide hiragana for each sentence. Also share 3 interesting things about this word so it will stick to my head. Ideally one interesting thing about. the kanji/writing, another thing about the meaning/reading, and one thing about the etymology. But feel free to mention something else if that is more important. When I copy it, make sure only the title for the word is heading in markdown. everything else is in body, highlight when needed. Don't include any romaji.
+
 * 軽減 (keigen): abatement; reduction​
 * 各位 (kakui): everyone; each and every one (of you); ladies and gentlemen​
 * 道案内 (michiannai): guidance; showing the way; guide​; guidepost; signpost; waymark​
