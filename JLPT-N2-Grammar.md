@@ -18,9 +18,6 @@
 * どうせ (douse): anyway, anyhow
 * どうやら (dou yara): it seems like, it appears that
 * える / うる (eru/uru): can, is possible
-
-Explain following JLPT N2 grammar points to me. Explain each in details and compare with other similar grammars. Give 3 example sentences. For each sentence provide reading in hiragana. Don't include any romaji. Also share 3 very interesting things about this grammar so it will stick to my head. When I copy it, make sure only the title for the grammar is heading in markdown. everything else is in body, highlight when needed.
-
 * えない (enai): unable to, cannot
 * ふたたび (futatabi): again, once more
 * ふうに (fuu ni): in a way (this way/that way/what way)
@@ -76,6 +73,9 @@ Explain following JLPT N2 grammar points to me. Explain each in details and comp
 * 中を (naka o): in, on
 * なお (nao): furthermore, still, yet [used to add more information to the sentence]
 * ないではいられない (nai dewa irarenai): can’t help but feel, can’t help but do
+
+Explain following JLPT N2 grammar points to me. Explain each in details and compare with other similar grammars. Also give additional info on Cultural Insight. Give 3 example sentences. For each sentence provide reading in hiragana. Don't include any romaji. Also share 3 very interesting things about this grammar so it will stick to my head. When I copy it, make sure only the title for the grammar is heading in markdown. everything else is in body, highlight when needed.
+
 * ないことには～ない (nai koto niwa~nai): unless you do something
 * なくはない (naku wa nai): it’s not that…, can, may be
 * なにも～ない (nani mo~nai): no need to
