@@ -85,7 +85,7 @@
 * ねばならない (neba naranai): have to, must
 * にあたり (ni atari): at the time, on the occasion of
 
-Explain following JLPT N2 grammar points to me. Explain each in details and compare with other similar grammars. Also give additional info on Cultural Insight. Give 3 example sentences. For each sentence provide reading in hiragana. Don't include any romaji. Also share 3 very interesting things about this grammar so it will stick to my head. When I copy it, make sure only the title for the grammar is heading in markdown. everything else is in body, highlight when needed.
+Explain following JLPT N2 grammar points to me. Explain each in details and compare with other similar grammars. Also give additional info on Cultural Insight. Give 3 example sentences. For each sentence provide reading in hiragana and the translation. Don't include any romaji. Also share 3 very interesting things about this grammar so it will stick to my head. When I copy it, make sure only the title for the grammar is heading in markdown. everything else is in body, highlight when needed.
 
 * に反して (ni han shite): against, contrary to
 * にほかならない (ni hoka naranai): nothing but, none other than
