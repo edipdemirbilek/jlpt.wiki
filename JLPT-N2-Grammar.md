@@ -28,6 +28,9 @@
 * 反面 (hanmen): on the other hand
 * 果たして (hatashite): sure enough, really
 * 以上 (ijou): because, now that
+
+-- no culture
+
 * 以上に (ijou ni): more than, no less than
 * いきなり (ikinari): suddenly, all of a sudden
 * いわゆる (iwayuru): so-called, so to speak
@@ -73,6 +76,9 @@
 * 中を (naka o): in, on
 * なお (nao): furthermore, still, yet [used to add more information to the sentence]
 * ないではいられない (nai dewa irarenai): can’t help but feel, can’t help but do
+
+-- no culture
+
 * ないことには～ない (nai koto niwa~nai): unless you do something
 * なくはない (naku wa nai): it’s not that…, can, may be
 * なにも～ない (nani mo~nai): no need to
