@@ -57,10 +57,6 @@
 * 分別 (bunbetsu): separation (e.g. of rubbish when recycling); classification; discrimination; division; distinction​
 * 取り組み (torikumi): bout (in sports, etc.); match; effort; initiative; dealing with; grappling with; wrestling with​
 * 体制 (taisei): order; system; structure; set-up; organization; organisation​
-
-Explain following JLPT N2 vocabulary. For each mention other similar words with difference. Also give additional info on Cultural Insight and share 3 interesting things about this word so it will stick to my head. Ideally one interesting thing about the kanji/writing, another thing about the meaning/reading, and one thing about the etymology. But feel free to mention something else if that is more important.
-Give 3 example sentences for each entry and provide hiragana and translation for each sentence. When I copy it, make sure only the title for the word is heading in markdown. everything else is in body, highlight when needed. Don't include any romaji in output even if I have provided. replace my romaji with hiragana. 
-
 * 軽減 (keigen): abatement; reduction​
 * 各位 (kakui): everyone; each and every one (of you); ladies and gentlemen​
 * 道案内 (michiannai): guidance; showing the way; guide​; guidepost; signpost; waymark​
@@ -77,6 +73,10 @@ Give 3 example sentences for each entry and provide hiragana and translation for
 * 学歴 (gakureki): academic background​
 * 美容院 (biyouin): beauty parlor; beauty salon; hairdressing salon​
 * 災害 (saigai): calamity; disaster; misfortune​
+
+Explain following JLPT N2 vocabulary. For each mention other similar words with difference. Also give additional info on Cultural Insight and share 3 interesting things about this word so it will stick to my head. Ideally one interesting thing about the kanji/writing, another thing about the meaning/reading, and one thing about the etymology. But feel free to mention something else if that is more important.
+Give 3 example sentences for each entry and provide hiragana and translation for each sentence. When I copy it, make sure only the title for the word is heading in markdown. everything else is in body, highlight when needed. Don't include any romaji in output even if I have provided. replace my romaji with hiragana.
+
 * 手に入れる (te ni ireru): to obtain; to procure​
 * 打ち合わせ (uchiawase): advance arrangements; preparatory meeting; briefing session​
 * 対戦 (taisen): waging war; competition​
