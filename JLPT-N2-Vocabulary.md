@@ -221,10 +221,6 @@
 * さわやか: fresh; refreshing; invigorating​
 * 最低限 (saiteigen): minimum; at the very least​
 * 緊張感 (kinchoukan): feeling of tension; air of tension; tension; nervousness
-
-Explain following JLPT N2 vocabulary. For each mention other similar words with difference. Also give additional info on Cultural Insight and share 3 interesting things about this word so it will stick to my head. Ideally one interesting thing about the kanji/writing, another thing about the meaning/reading, and one thing about the etymology. But feel free to mention something else if that is more important.
-Give 3 example sentences for each entry and provide hiragana and translation for each sentence. When I copy it, make sure only the title for the word is heading in markdown. everything else is in body, highlight when needed. Don't include any romaji in output even if I have provided. replace my romaji with hiragana.
-
 * 差し引く (sashihiku): to deduct; to take away; to dock​; to make allowances for something; to bear something in mind
 * 避難 (hinan): taking refuge; finding shelter; evacuation; escape; seeking safe haven​
 * 手書き (tegaki): handwriting; handwritten; hand-painted; hand-drawn​
@@ -257,6 +253,10 @@ Give 3 example sentences for each entry and provide hiragana and translation for
 * 活発 (kappatsu): lively; active; vigorous; animated; brisk​
 * 直後 (chokugo): immediately following​
 * 強風 (kyoufuu): strong wind; high wind; moderate gale​
+
+Explain following JLPT N2 vocabulary. For each mention other similar words with difference. Also give additional info on Cultural Insight and share 3 interesting things about this word so it will stick to my head. Ideally one interesting thing about the kanji/writing, another thing about the meaning/reading, and one thing about the etymology. But feel free to mention something else if that is more important.
+Give 3 example sentences for each entry and provide hiragana and translation for each sentence. When I copy it, make sure only the title for the word is heading in markdown. everything else is in body, highlight when needed. Don't include any romaji in output even if I have provided. replace my romaji with hiragana.
+
 * 各自 (kakuji): each (person); everyone; individual; respective​
 * 停止 (teishi): stoppage; coming to a stop; halt; standstill​; ceasing (movement, activity, etc.); suspension (of operations); interruption (e.g. of electricity supply); cutting off​
 * 荒れる (areru): to be stormy; to be rough​; to be ruined; to fall into ruin​; to be in a bad temper; to lose one’s temper​
